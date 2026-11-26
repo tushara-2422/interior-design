@@ -61,7 +61,7 @@ function listen(port, attemptsLeft = 20) {
 
 server.once("listening", () => {
   const { port } = server.address();
-  console.log(`\n  Modern Nest landing page running at  http://localhost:${port}\n`);
+  console.log(`\n  Homely site running at  http://localhost:${port}\n`);
 });
 
 listen(startPort);
