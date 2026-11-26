@@ -1,0 +1,10 @@
+{
+  "name": "modern-nest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page for an interior design studio",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}

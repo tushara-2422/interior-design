@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Halden Studio — Interiors & Bespoke Furniture</title>
+  <meta name="description" content="Halden is a small interior design and furniture studio. We design homes slowly, build most of the furniture ourselves, and stay until the last cushion is in place." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__word">Halden</span>
+      <span class="loader__count"><span data-count>0</span>%</span>
+    </div>
+  </div>
+
+  <!-- Film grain for a tactile, printed feel -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Cursor label (only shows over project cards) -->
+  <div class="cursor" aria-hidden="true"><span>View</span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav glass">
+    <a href="#top" class="nav__logo" data-scroll-to>Halden<sup>®</sup></a>
+    <nav class="nav__links">
+      <a href="#studio" data-scroll-to>Studio</a>
+      <a href="#services" data-scroll-to>Services</a>
+      <a href="#work" data-scroll-to>Work</a>
+      <a href="#process" data-scroll-to>Process</a>
+    </nav>
+    <a href="#contact" class="nav__cta" data-scroll-to>Book a visit</a>
+    <button class="nav__burger" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <div class="menu glass" aria-hidden="true">
+    <a href="#studio" data-scroll-to>Studio</a>
+    <a href="#services" data-scroll-to>Services</a>
+    <a href="#work" data-scroll-to>Work</a>
+    <a href="#process" data-scroll-to>Process</a>
+    <a href="#contact" data-scroll-to>Book a visit</a>
+  </div>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__media" data-parallax="0.18">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2400&q=80" alt="Open living room with a walnut feature wall and soft grey sofa" />
+      </div>
+      <div class="hero__shade"></div>
+
+      <div class="hero__content">
+        <p class="eyebrow eyebrow--light reveal">Interiors &amp; bespoke furniture — since 2011</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Rooms that</span></span>
+          <span class="line"><span>remember the <em>people</em></span></span>
+          <span class="line"><span>who live in them.</span></span>
+        </h1>
+      </div>
+
+      <div class="hero__bottom">
+        <div class="glass glass--dark hero__card reveal">
+          <div class="hero__card-top">
+            <span class="dot"></span>
+            <span>On site this week</span>
+          </div>
+          <p>A three-bedroom apartment for a family of four and one very opinionated cat. Week 6 of 11: oak floors are in, the kitchen arrives Thursday.</p>
+          <a href="#work" data-scroll-to class="link-arrow">See finished homes <span>→</span></a>
+        </div>
+
+        <div class="hero__scroll">
+          <span>Scroll</span>
+          <i></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MANIFESTO ============ -->
+    <section class="intro" id="studio">
+      <div class="container intro__grid">
+        <p class="eyebrow">(01) — The studio</p>
+        <div>
+          <p class="intro__text" data-words>
+            We are eleven people, a joinery workshop and a long table covered in fabric swatches. We don't believe in show-flat interiors. A good home should look like you — the books you actually read, the chair your grandfather left you, the corner where the light is best at four o'clock.
+          </p>
+          <div class="intro__meta">
+            <div class="intro__sig">
+              <span class="sig">Meera &amp; Tomas</span>
+              <span class="muted">Founders, Halden Studio</span>
+            </div>
+            <div class="stats">
+              <div><strong data-counter="140">0</strong><span>Homes finished</span></div>
+              <div><strong data-counter="12">0</strong><span>Years together</span></div>
+              <div><strong data-counter="1">0</strong><span>Workshop, our own</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container intro__images">
+        <figure class="intro__img intro__img--a reveal-img">
+          <img data-parallax-img="0.07" src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=1400&q=80" alt="Soft beige living room with rattan mirrors" />
+        </figure>
+        <figure class="intro__img intro__img--b reveal-img">
+          <img data-parallax-img="0.07" src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1000&q=80" alt="Mustard armchair beside a brass floor lamp" />
+          <figcaption class="glass glass--light">Reupholstered, not replaced. <br/>The armchair is from 1974.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Smoked oak</span><i>✦</i><span>Travertine</span><i>✦</i><span>Washed linen</span><i>✦</i><span>Aged brass</span><i>✦</i><span>Cane</span><i>✦</i><span>Terrazzo</span><i>✦</i><span>Lime plaster</span><i>✦</i>
+        <span>Smoked oak</span><i>✦</i><span>Travertine</span><i>✦</i><span>Washed linen</span><i>✦</i><span>Aged brass</span><i>✦</i><span>Cane</span><i>✦</i><span>Terrazzo</span><i>✦</i><span>Lime plaster</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">(02) — What we do</p>
+          <h2 class="h2 reveal">Four things, <em>done properly.</em></h2>
+        </div>
+
+        <ul class="services__list">
+          <li class="service" data-img="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80">
+            <span class="service__num">01</span>
+            <h3>Full-home interiors</h3>
+            <p>From empty shell to the day you move in. Layouts, lighting, finishes, every last hinge.</p>
+            <span class="service__arrow">↗</span>
+          </li>
+          <li class="service" data-img="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=900&q=80">
+            <span class="service__num">02</span>
+            <h3>Bespoke furniture</h3>
+            <p>Drawn in the studio, built in our workshop downstairs. Made to fit the wall, not the catalogue.</p>
+            <span class="service__arrow">↗</span>
+          </li>
+          <li class="service" data-img="https://images.unsplash.com/photo-1602872030219-ad2b9a54315c?auto=format&fit=crop&w=900&q=80">
+            <span class="service__num">03</span>
+            <h3>Kitchens &amp; joinery</h3>
+            <p>Kitchens built for people who cook, and wardrobes that actually hold a winter's worth of coats.</p>
+            <span class="service__arrow">↗</span>
+          </li>
+          <li class="service" data-img="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80">
+            <span class="service__num">04</span>
+            <h3>Styling &amp; sourcing</h3>
+            <p>Art, rugs, lamps and the odd flea-market find. The layer that makes a room feel lived in.</p>
+            <span class="service__arrow">↗</span>
+          </li>
+        </ul>
+      </div>
+      <div class="services__float" aria-hidden="true"><img alt="" /></div>
+    </section>
+
+    <!-- ============ WORK (horizontal scroll) ============ -->
+    <section class="work" id="work">
+      <div class="work__sticky">
+        <div class="work__head container">
+          <p class="eyebrow eyebrow--light">(03) — Selected homes</p>
+          <h2 class="h2 h2--light">Recent <em>work</em></h2>
+          <div class="work__progress"><i></i></div>
+        </div>
+
+        <div class="work__track">
+          <article class="project" data-cursor>
+            <figure><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=80" alt="Warm living room with low sofa and clerestory window" /></figure>
+            <div class="project__info glass">
+              <span class="muted-light">Bandra West · 2025</span>
+              <h3>The Long Window House</h3>
+              <p>2,400 sq ft · Full interior + furniture</p>
+            </div>
+          </article>
+
+          <article class="project project--tall" data-cursor>
+            <figure><img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1200&q=80" alt="Bedroom with charcoal wall and channel-tufted bed" /></figure>
+            <div class="project__info glass">
+              <span class="muted-light">Alibaug · 2024</span>
+              <h3>Charcoal &amp; Linen</h3>
+              <p>Weekend home · Bedrooms</p>
+            </div>
+          </article>
+
+          <article class="project" data-cursor>
+            <figure><img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1600&q=80" alt="Dining room with green velvet chairs and round mirror" /></figure>
+            <div class="project__info glass">
+              <span class="muted-light">Pune · 2024</span>
+              <h3>Sunday Lunch Room</h3>
+              <p>Dining · Bespoke table for twelve</p>
+            </div>
+          </article>
+
+          <article class="project project--tall" data-cursor>
+            <figure><img src="https://images.unsplash.com/photo-1602872030219-ad2b9a54315c?auto=format&fit=crop&w=1200&q=80" alt="Dining space under a floating timber staircase" /></figure>
+            <div class="project__info glass">
+              <span class="muted-light">Goa · 2023</span>
+              <h3>Under the Stairs</h3>
+              <p>Villa · Joinery + staircase</p>
+            </div>
+          </article>
+
+          <article class="project" data-cursor>
+            <figure><img src="https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=1600&q=80" alt="Open plan living with walnut wall opening to a terrace" /></figure>
+            <div class="project__info glass">
+              <span class="muted-light">Juhu · 2023</span>
+              <h3>Terrace Apartment</h3>
+              <p>Penthouse · Indoor-outdoor living</p>
+            </div>
+          </article>
+
+          <div class="work__end">
+            <p>Every one of these started with a cup of tea and a floor plan.</p>
+            <a href="#contact" data-scroll-to class="btn btn--light">Start yours</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="process" id="process">
+      <div class="container process__grid">
+        <div class="process__left">
+          <p class="eyebrow">(04) — How it actually goes</p>
+          <h2 class="h2 reveal">No mood boards <br/>made in <em>a hurry.</em></h2>
+          <div class="process__frame">
+            <img class="is-active" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80" alt="" />
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=1200&q=80" alt="" />
+            <img src="https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?auto=format&fit=crop&w=1200&q=80" alt="" />
+            <img src="https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=1200&q=80" alt="" />
+            <span class="process__tag glass glass--light">Step <b data-step>01</b> / 04</span>
+          </div>
+        </div>
+
+        <ol class="process__steps">
+          <li class="step" data-index="0">
+            <span class="step__week">Weeks 1–2</span>
+            <h3>We listen first</h3>
+            <p>We come over, measure everything and ask a lot of nosy questions. Who cooks, who reads in bed, where the shoes always end up. You'll probably make us tea.</p>
+          </li>
+          <li class="step" data-index="1">
+            <span class="step__week">Weeks 3–6</span>
+            <h3>Drawings &amp; samples</h3>
+            <p>Hand sketches, then proper drawings. We bring real samples to your home — stone, wood, fabric — because colours lie on a screen.</p>
+          </li>
+          <li class="step" data-index="2">
+            <span class="step__week">Weeks 7–16</span>
+            <h3>The workshop</h3>
+            <p>Our carpenters build your furniture while the site team handles the rest. One project manager, one phone number, weekly photo updates.</p>
+          </li>
+          <li class="step" data-index="3">
+            <span class="step__week">Move-in day</span>
+            <h3>The last cushion</h3>
+            <p>We style every room, hang the art and make the beds. You walk in to a finished home. We come back after three months to fix anything that bugs you.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIAL ============ -->
+    <section class="quote">
+      <div class="quote__media" data-parallax="0.15">
+        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=2400&q=80" alt="Modern house facade at dusk with warm interior light" />
+      </div>
+      <div class="quote__shade"></div>
+      <div class="container quote__inner">
+        <blockquote class="glass glass--dark quote__card reveal">
+          <span class="quote__mark">“</span>
+          <p>They talked us out of three things we thought we wanted, and they were right about all three. Two years on, I still run my hand along the kitchen counter every morning.</p>
+          <footer>
+            <strong>Ananya R.</strong>
+            <span>The Long Window House</span>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__left">
+          <p class="eyebrow">(05) — Say hello</p>
+          <h2 class="h2 h2--xl reveal">Let's talk about <em>your</em> place.</h2>
+          <p class="contact__note">We take on around twelve homes a year, so we can give each one the time it deserves. Tell us a little about yours and Meera will reply herself, usually within two days.</p>
+          <div class="contact__details">
+            <div><span class="muted">Studio</span><p>14 Pali Hill Road, Bandra<br/>Open Tue–Sat, 10–6</p></div>
+            <div><span class="muted">Write</span><p><a href="mailto:hello@haldenstudio.com">hello@haldenstudio.com</a></p></div>
+            <div><span class="muted">Call</span><p><a href="tel:+910000000000">+91 00000 00000</a></p></div>
+          </div>
+        </div>
+
+        <form class="contact__form glass glass--paper" onsubmit="event.preventDefault(); this.classList.add('is-sent');">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" type="text" placeholder="What should we call you?" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <span class="label">What kind of space?</span>
+            <div class="chips">
+              <label><input type="radio" name="space" checked /><span>Apartment</span></label>
+              <label><input type="radio" name="space" /><span>House / villa</span></label>
+              <label><input type="radio" name="space" /><span>Just a room</span></label>
+              <label><input type="radio" name="space" /><span>Furniture only</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="msg">Tell us about it</label>
+            <textarea id="msg" rows="3" placeholder="Where is it, what's not working, what you love…"></textarea>
+          </div>
+          <button class="btn btn--dark" type="submit"><span>Send to the studio</span> <span>→</span></button>
+          <p class="form__thanks">Thank you — it's on Meera's desk. Talk soon.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <p>Halden Studio — interiors, furniture &amp; the odd bit of plastering.</p>
+      <div class="footer__links">
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">Journal</a>
+        <a href="#top" data-scroll-to>Back to top ↑</a>
+      </div>
+    </div>
+    <div class="footer__word" aria-hidden="true">Halden</div>
+    <div class="container footer__bottom">
+      <span>© 2026 Halden Studio</span>
+      <span>Made slowly, in Mumbai.</span>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
